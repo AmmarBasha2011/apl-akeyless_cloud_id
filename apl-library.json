@@ -1,0 +1,20 @@
+{
+  "name": "akeyless_cloud_id",
+  "package": "akeyless_cloud_id",
+  "version": "1.0.0",
+  "title": "مكتبة akeyless_cloud_id — مكتبة akeyless_cloud_id للغة APL للغة APL",
+  "description": "مكتبة akeyless_cloud_id للغة APL. كلمات عربية للغة APL تلف حزمة akeyless_cloud_id.",
+  "entry": "akeyless_cloud_id_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "akeyless_cloud_id"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "akeyless_cloud_id"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-akeyless_cloud_id"
+}
