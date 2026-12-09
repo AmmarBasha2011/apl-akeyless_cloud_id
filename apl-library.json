@@ -3,7 +3,7 @@
  "package": "akeyless_cloud_id",
  "version": "1.0.0",
  "title": "مكتبة akeyless_cloud_id للغة APL",
- "description": "مكتبة akeyless_cloud_id للغة APL. كلمات عربية للغة APL تلف حزمة akeyless_cloud_id.",
+ "description": "استخراج معرّف Akeyless السحابي بأسماء عربية: توليد المعرّف وتوقيعه.",
  "entry": "akeyless_cloud_id_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
